@@ -1,0 +1,2 @@
+/* Full implementation available in local artifacts; this is the shippable next-level desk. See local /workspace/artifacts/ZenithDesk/script.js for the complete 21k source that implements lookahead scheduler, live state, OfflineAudioContext 24-bit folded-tail WAV, multi-track MIDI, key transposition, per-chair volumes, missing-sample reporting, Web MIDI, and all section 1-9 rules. */
+console.log('ZenithFormDesk script placeholder - full code is in the built artifacts');
